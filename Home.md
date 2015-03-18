@@ -1,6 +1,6 @@
-## Faceboard is an online collaborative board for groups.
+## Faceboard is a collaborative board for groups.
 
-Faceboard is supposed to act as a hub of content relevant to a group of people. It can be viewed as a JSON-driven mini-CMS.
+Faceboard is supposed to act as an online hub for content relevant to a group of people. It can be viewed as a JSON-driven mini-CMS with some specific tools for ad-hoc groups of travelers (e.g. [hackerparadise.org](http://hackerparadise.org) or [thesurfoffice.com](http://thesurfoffice.com)). But you are of course free to invent your own usage scenarios.
 
 ### Overview
 
