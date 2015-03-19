@@ -1,6 +1,6 @@
-Each board is encoded as JSON object.
+Each board is encoded as a JSON object.
 
-Top-level structure is following
+Top-level structure should be following:
 
 ```javascript
 {
