@@ -1,11 +1,11 @@
 ## Development
 
-Initial clone. Note: You must have ClojureScript environment properly setup on your machine.
+Initial clone. Note: You must have ClojureScript environment properly set up on your machine.
 
     git clone git@github.com:darwin/faceboard.git
     cd faceboard
 
-In terminal run figwheel (automatic code rebuilding):
+In a terminal session run figwheel (automatic code rebuilding):
 
     lein figwheel
 
@@ -13,4 +13,8 @@ In a separate terminal session run garden (automatic css regeneration):
 
     lein garden auto
 
-Server should start at [localhost:3000](http://localhost:3000).
+In another terminal session run automatic rebuilding of editor page: 
+
+    lein cljsbuild auto dev-editor
+
+The server should start at [localhost:8000](http://localhost:8000).
