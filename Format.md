@@ -4,7 +4,7 @@ Top-level structure should be following:
 
 ```javascript
 {
-  "version": 2
+  "version": 4
   "board": {
     "name": "hacker paradise"
   },
@@ -28,7 +28,7 @@ Each tab has following structure:
 ```
 
 We support several tab kinds e.g. `iframe`, `gist`, `inkpad` and our special `people`. 
-Please look at [fb.binaryage.com/#/board/sample](http://fb.binaryage.com/#/board/sample) to see kitchen-sink of various examples.
+Please look at [faceboard.io/#/board/sample](http://faceboard.io/#/board/sample) to see kitchen-sink of various examples.
 
 For example simple people tab might look like this:
 
